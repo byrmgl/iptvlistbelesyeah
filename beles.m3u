@@ -45,6 +45,10 @@ https://xbyte.lxi.be/live/XByte/123456/1465222156.ts
 https://xbyte.lxi.be/live/XByte/123456/1517223010.ts
 #EXTINF:-1 tvg-id="Sport.12.-.myTeamTV.de" group-title="Almanya",MAGENTA SPORT 12 1
 https://xbyte.lxi.be/live/XByte/123456/657914094.ts
+#EXTINF:-1 tvg-logo="",MAGENTA SPORT 13 (6)
+https://xbyte.lxi.be/vavo.php?ID=308408190
+#EXTINF:-1 tvg-logo="",MAGENTA SPORT 13 HD (1)
+https://xbyte.lxi.be/vavo.php?ID=4153591631
 #EXTINF:-1 tvg-id="Sport.14.-.myTeamTV.de" group-title="Almanya",MAGENTA SPORT 14
 https://xbyte.lxi.be/live/XByte/123456/1719537235.ts
 #EXTINF:-1 tvg-id="Sport.15.-.myTeamTV.de" group-title="Almanya",MAGENTA SPORT 15
