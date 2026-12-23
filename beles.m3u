@@ -59,3 +59,8 @@ https://xbyte.lxi.be/live/XByte/123456/889545754.ts
 https://xbyte.lxi.be/live/XByte/123456/1511090235.ts
 #EXTINF:-1 tvg-id="Sport.18.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 18
 https://xbyte.lxi.be/live/XByte/123456/582311778.ts
+#EXTINF:-1 tvg-id="Ssport.tr" group-title="Türkiye",S SPORT
+https://xbyte.lxi.be/live/XByte/123456/119425418.ts
+#EXTINF:-1 tvg-id="Ssport.2.tr" group-title="Türkiye",S SPORT 2
+https://xbyte.lxi.be/live/XByte/123456/470198786.ts
+
