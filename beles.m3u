@@ -77,14 +77,14 @@ https://xbyte.lxi.be/live/XByte/123456/845478087.ts
 https://xbyte.lxi.be/live/XByte/123456/518965850.ts
 #EXTINF:-1 tvg-id="1743653042" group-title="BeInSports",BEIN SPORTS 1 (720P)
 https://xbyte.lxi.be/live/XByte/123456/1743653042.ts
-#EXTINF:-1 tvg-id="1607813937" group-title="BeInSports",BEIN SPORTS 1 + (1)
-https://xbyte.lxi.be/live/XByte/123456/1607813937.ts
 #EXTINF:-1 tvg-id="1498916081" group-title="BeInSports",BEIN SPORTS 1 50 FPS (1)
 https://xbyte.lxi.be/live/XByte/123456/1498916081.ts
-#EXTINF:-1 tvg-id="1797002964" group-title="BeInSports",BEIN SPORTS 1 H265 (1)
-https://xbyte.lxi.be/live/XByte/123456/1797002964.ts
-#EXTINF:-1 tvg-id="468604033" group-title="BeInSports",BEIN SPORTS 1 HD (TURKEY) (1)
-https://xbyte.lxi.be/live/XByte/123456/468604033.ts
+#EXTINF:-1 tvg-id="2066924560" group-title="BeInSports",BEIN SPORTS 720P FEED (1)
+https://xbyte.lxi.be/live/XByte/123456/2066924560.ts
+#EXTINF:-1 tvg-id="2101537913" group-title="BeInSports",BEIN SPORTS 8K FEED (1)
+https://xbyte.lxi.be/live/XByte/123456/2101537913.ts
+#EXTINF:-1 tvg-id="1908202899" group-title="BeInSports",BEIN SPORTS FEED (OZEL FEED YAYIN) (1)
+https://xbyte.lxi.be/live/XByte/123456/1908202899.ts
 #EXTINF:-1 tvg-id="1041206944" group-title="BeInSports",BEIN SPORTS 2 HD (1)
 https://xbyte.lxi.be/live/XByte/123456/1041206944.ts
 #EXTINF:-1 tvg-id="707528239" group-title="BeInSports",BEIN SPORTS 2 UHD (1)
@@ -107,10 +107,4 @@ https://xbyte.lxi.be/live/XByte/123456/1618576350.ts
 https://xbyte.lxi.be/live/XByte/123456/42804133.ts
 #EXTINF:-1 tvg-id="763979449" group-title="BeInSports",BEIN SPORTS 5 HD (1)
 https://xbyte.lxi.be/live/XByte/123456/763979449.ts
-#EXTINF:-1 tvg-id="2066924560" group-title="BeInSports",BEIN SPORTS 720P FEED (1)
-https://xbyte.lxi.be/live/XByte/123456/2066924560.ts
-#EXTINF:-1 tvg-id="2101537913" group-title="BeInSports",BEIN SPORTS 8K FEED (1)
-https://xbyte.lxi.be/live/XByte/123456/2101537913.ts
-#EXTINF:-1 tvg-id="1908202899" group-title="BeInSports",BEIN SPORTS FEED (OZEL FEED YAYIN) (1)
-https://xbyte.lxi.be/live/XByte/123456/1908202899.ts
 
