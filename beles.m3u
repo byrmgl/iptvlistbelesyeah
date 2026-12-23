@@ -1,8 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Sport.1.-.myTeamTV.de" group-title="MagentaTv(yedek)",MAGENTA SPORT 1
-https://xbyte.lxi.be/live/XByte/123456/1669448025.ts
 #EXTINF:-1 tvg-id="Sport.1.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 1
 https://xbyte.lxi.be/live/XByte/123456/189102150.ts
+#EXTINF:-1 tvg-id="Sport.1.-.myTeamTV.de" group-title="MagentaTv(yedek)",MAGENTA SPORT 1
+https://xbyte.lxi.be/live/XByte/123456/1669448025.ts
 #EXTINF:-1 tvg-id="Sport.2.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 2
 https://xbyte.lxi.be/live/XByte/123456/1493053057.ts
 #EXTINF:-1 tvg-id="Sport.2.-.myTeamTV.de" group-title="MagentaTv(yedek)",MAGENTA SPORT 2
@@ -75,36 +75,24 @@ https://xbyte.lxi.be/live/XByte/123456/587864738.ts
 https://xbyte.lxi.be/live/XByte/123456/845478087.ts
 #EXTINF:-1 tvg-id="518965850" group-title="Ssport",S SPORT 2 (3)
 https://xbyte.lxi.be/live/XByte/123456/518965850.ts
-#EXTINF:-1 tvg-id="1743653042" group-title="BeInSports",BEIN SPORTS 1 (720P)
-https://xbyte.lxi.be/live/XByte/123456/1743653042.ts
-#EXTINF:-1 tvg-id="1498916081" group-title="BeInSports",BEIN SPORTS 1 50 FPS (1)
+#EXTINF:-1 tvg-id="1498916081" group-title="BeInSports",BEIN SPORTS 1 
 https://xbyte.lxi.be/live/XByte/123456/1498916081.ts
-#EXTINF:-1 tvg-id="2066924560" group-title="BeInSports",BEIN SPORTS 720P FEED (1)
-https://xbyte.lxi.be/live/XByte/123456/2066924560.ts
-#EXTINF:-1 tvg-id="2101537913" group-title="BeInSports",BEIN SPORTS 8K FEED (1)
-https://xbyte.lxi.be/live/XByte/123456/2101537913.ts
-#EXTINF:-1 tvg-id="1908202899" group-title="BeInSports",BEIN SPORTS FEED (OZEL FEED YAYIN) (1)
-https://xbyte.lxi.be/live/XByte/123456/1908202899.ts
-#EXTINF:-1 tvg-id="1041206944" group-title="BeInSports",BEIN SPORTS 2 HD (1)
-https://xbyte.lxi.be/live/XByte/123456/1041206944.ts
-#EXTINF:-1 tvg-id="707528239" group-title="BeInSports",BEIN SPORTS 2 UHD (1)
-https://xbyte.lxi.be/live/XByte/123456/707528239.ts
-#EXTINF:-1 tvg-id="1289012889" group-title="BeInSports",BEIN SPORTS 3 HD (1)
-https://xbyte.lxi.be/live/XByte/123456/1289012889.ts
-#EXTINF:-1 tvg-id="6602340" group-title="BeInSports",BEIN SPORTS 3 UHD (1)
-https://xbyte.lxi.be/live/XByte/123456/6602340.ts
-#EXTINF:-1 tvg-id="558463228" group-title="BeInSports",BEIN SPORTS 4 HD (1)
-https://xbyte.lxi.be/live/XByte/123456/558463228.ts
-#EXTINF:-1 tvg-id="1939827182" group-title="BeInSports",BEIN SPORTS 4 UHD (1)
-https://xbyte.lxi.be/live/XByte/123456/1939827182.ts
-#EXTINF:-1 tvg-id="226302613" group-title="BeInSports",BEIN SPORTS 4K FEED(KUTU) (1)
+#EXTINF:-1 tvg-id="226302613" group-title="BeInSports",BEIN SPORTS 1 (1)
 https://xbyte.lxi.be/live/XByte/123456/226302613.ts
-#EXTINF:-1 tvg-id="548707203" group-title="BeInSports",BEIN SPORTS 4K FEED(UYDU) (1)
-https://xbyte.lxi.be/live/XByte/123456/548707203.ts
-#EXTINF:-1 tvg-id="1618576350" group-title="BeInSports",BEIN SPORTS 5 (MATCH TIME) (7)
-https://xbyte.lxi.be/live/XByte/123456/1618576350.ts
-#EXTINF:-1 tvg-id="42804133" group-title="BeInSports",BEIN SPORTS 5 FHD (1)
+#EXTINF:-1 tvg-id="1041206944" group-title="BeInSports",BEIN SPORTS 2
+https://xbyte.lxi.be/live/XByte/123456/1041206944.ts
+#EXTINF:-1 tvg-id="707528239" group-title="BeInSports",BEIN SPORTS 2 (1)
+https://xbyte.lxi.be/live/XByte/123456/707528239.ts
+#EXTINF:-1 tvg-id="1289012889" group-title="BeInSports",BEIN SPORTS 3
+https://xbyte.lxi.be/live/XByte/123456/1289012889.ts
+#EXTINF:-1 tvg-id="6602340" group-title="BeInSports",BEIN SPORTS 3 (1)
+https://xbyte.lxi.be/live/XByte/123456/6602340.ts
+#EXTINF:-1 tvg-id="558463228" group-title="BeInSports",BEIN SPORTS 4
+https://xbyte.lxi.be/live/XByte/123456/558463228.ts
+#EXTINF:-1 tvg-id="1939827182" group-title="BeInSports",BEIN SPORTS 4 (1)
+https://xbyte.lxi.be/live/XByte/123456/1939827182.ts
+#EXTINF:-1 tvg-id="42804133" group-title="BeInSports",BEIN SPORTS 5
 https://xbyte.lxi.be/live/XByte/123456/42804133.ts
-#EXTINF:-1 tvg-id="763979449" group-title="BeInSports",BEIN SPORTS 5 HD (1)
+#EXTINF:-1 tvg-id="763979449" group-title="BeInSports",BEIN SPORTS 5 (1)
 https://xbyte.lxi.be/live/XByte/123456/763979449.ts
 
