@@ -53,6 +53,8 @@ https://xbyte.lxi.be/live/XByte/123456/632645531.ts
 https://xbyte.lxi.be/live/XByte/123456/1719537235.ts
 #EXTINF:-1 tvg-id="Sport.15.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 15
 https://xbyte.lxi.be/live/XByte/123456/1550852372.ts
+#EXTINF:-1 tvg-id="1927836780" group-title="MagentaTv",MAGENTA FUSSBALL 15 HD (1)
+https://xbyte.lxi.be/live/XByte/123456/1927836780.ts
 #EXTINF:-1 tvg-id="Sport.16.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 16
 https://xbyte.lxi.be/live/XByte/123456/1628489363.ts
 #EXTINF:-1 tvg-id="Sport.17.-.myTeamTV.de" group-title="MagentaTv",MAGENTA SPORT 17
